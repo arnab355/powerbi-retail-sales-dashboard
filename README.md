@@ -36,5 +36,5 @@ An interactive Power BI dashboard analyzing retail sales performance, profitabil
 
 ## Author
 **Arnab Saha**
-* LinkedIn: [arnab-saha-799751367](https://www.linkedin.com/in/arnab-saha-799751367)
+* LinkedIn: [[arnab-saha-799751367](https://www.linkedin.com/in/arnab-saha-799751367)](https://www.linkedin.com/in/arnab-saha-799751367/)
 * GitHub: [arnab355](https://github.com/arnab355)
